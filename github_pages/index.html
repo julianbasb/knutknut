@@ -425,31 +425,31 @@
     <script>
         // --- MATHEMATICAL EQUATIONS IN JAVASCRIPT ---
         const BCD_INTERVALS = [
-            { low: 7.00, high: 7.25, slope: -36.30, intercept: 367.10 },
-            { low: 7.25, high: 8.25, slope: -67.64, intercept: 651.50 },
-            { low: 8.25, high: 9.25, slope: -80.06, intercept: 811.65 },
-            { low: 9.25, high: 10.25, slope: -79.88, intercept: 872.11 },
-            { low: 10.25, high: 11.25, slope: -60.12, intercept: 728.30 },
-            { low: 11.25, high: 12.25, slope: -59.07, intercept: 776.71 },
-            { low: 12.25, high: 13.25, slope: -63.92, intercept: 897.85 },
-            { low: 13.25, high: 14.25, slope: -47.59, intercept: 738.65 },
-            { low: 14.25, high: 15.25, slope: -34.79, intercept: 614.78 },
-            { low: 15.25, high: 16.25, slope: -43.84, intercept: 812.27 },
-            { low: 16.25, high: 17.25, slope: -63.60, intercept: 1194.87 }
+            { low: 7.00, high: 7.25, slope: -36.3, intercept: 367.1 },
+            { low: 7.25, high: 8.25, slope: -67.6, intercept: 651.5 },
+            { low: 8.25, high: 9.25, slope: -80.1, intercept: 811.7 },
+            { low: 9.25, high: 10.25, slope: -79.9, intercept: 872.1 },
+            { low: 10.25, high: 11.25, slope: -60.1, intercept: 728.3 },
+            { low: 11.25, high: 12.25, slope: -59.1, intercept: 776.8 },
+            { low: 12.25, high: 13.25, slope: -63.9, intercept: 897.9 },
+            { low: 13.25, high: 14.25, slope: -47.6, intercept: 738.7 },
+            { low: 14.25, high: 15.25, slope: -34.8, intercept: 614.8 },
+            { low: 15.25, high: 16.25, slope: -43.8, intercept: 812.3 },
+            { low: 16.25, high: 17.25, slope: -63.6, intercept: 1194.8 }
         ];
 
         const BCE_INTERVALS = [
-            { low: 7.00, high: 7.25, slope: -64.84, intercept: 543.20 },
-            { low: 7.25, high: 8.25, slope: -57.99, intercept: 552.48 },
-            { low: 8.25, high: 9.25, slope: -60.24, intercept: 630.26 },
-            { low: 9.25, high: 10.25, slope: -59.41, intercept: 682.54 },
-            { low: 10.25, high: 11.25, slope: -58.36, intercept: 731.04 },
-            { low: 11.25, high: 12.25, slope: -63.81, intercept: 852.59 },
-            { low: 12.25, high: 13.25, slope: -60.75, intercept: 876.87 },
-            { low: 13.25, high: 14.25, slope: -59.25, intercept: 916.35 },
-            { low: 14.25, high: 15.25, slope: -57.37, intercept: 949.71 },
-            { low: 15.25, high: 16.25, slope: -58.66, intercept: 1027.28 },
-            { low: 16.25, high: 17.25, slope: -58.89, intercept: 1090.40 }
+            { low: 7.00, high: 7.25, slope: -64.8, intercept: 543.2 },
+            { low: 7.25, high: 8.25, slope: -58.0, intercept: 552.5 },
+            { low: 8.25, high: 9.25, slope: -60.2, intercept: 630.1 },
+            { low: 9.25, high: 10.25, slope: -59.4, intercept: 682.5 },
+            { low: 10.25, high: 11.25, slope: -58.2, intercept: 729.1 },
+            { low: 11.25, high: 12.25, slope: -63.8, intercept: 852.5 },
+            { low: 12.25, high: 13.25, slope: -60.7, intercept: 876.9 },
+            { low: 13.25, high: 14.25, slope: -53.9, intercept: 843.2 },
+            { low: 14.25, high: 15.25, slope: -57.4, intercept: 949.7 },
+            { low: 15.25, high: 16.25, slope: -58.7, intercept: 1027.4 },
+            { low: 16.25, high: 17.25, slope: -58.9, intercept: 1090.5 }
         ];
 
         function predictBCD(t) {
@@ -473,13 +473,7 @@
         }
 
         function predictACD(x) {
-            const base = 141.208171028210;
-            const slope = -1.857763594676;
-            const z1 = -(2.038913183625) * (x - 8.861364625860);
-            const z2 = -(1.672620676169) * (x - 14.980186722198);
-            const sig1 = 1.0 / (1.0 + Math.exp(Math.max(Math.min(z1, 700.0), -700.0)));
-            const sig2 = 1.0 / (1.0 + Math.exp(Math.max(Math.min(z2, 700.0), -700.0)));
-            return base + (slope * x) + (-44.149088388722 * sig1) + (63.050602349853 * sig2);
+            return 111.4 + 39.2 * Math.sin(-0.4 * x + 3.6);
         }
 
         function predictACE() {
