@@ -11,7 +11,7 @@ An intelligent transport route optimization system developed for **Knut Knut Tra
 ## 🚀 Live Demo
 
 Experience the interactive web app directly on **GitHub Pages**:
-🔗 **[https://rapuncel53.github.io/knutknut/](https://rapuncel53.github.io/knutknut/)**
+🔗 **[https://rapuncel53.github.io/knutknut/](https://julianbasb.github.io/knutknut/)**
 
 ---
 
